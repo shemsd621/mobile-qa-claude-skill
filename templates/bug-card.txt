@@ -1,0 +1,23 @@
+Title:
+BUG | Module | Description            (or SUGGESTION | Module | Description)
+
+Description:
+•  What is the issue?                  (or "What is the suggestion?")
+•  Why is it a problem (impact on user/system)?
+
+Steps to Reproduce:
+1. Step-by-step actions QA took
+2. Environment: app version/build, device brand and model, Android version,
+   screen size, network, test account (role only, no credentials), date
+
+Expected Behavior:
+•  What should happen if the system worked correctly
+
+Actual Behavior:
+•  What actually happened during testing (exact text and values)
+
+Severity/Priority:
+•  Critical / Moderate / Minor
+
+Attachments:
+•  Screenshots (embedded, captioned), recordings, logs (file names in qa-evidence\out)

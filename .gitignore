@@ -1,0 +1,26 @@
+# Test evidence and session files (may contain personal data)
+qa-evidence/
+out/
+*.png
+*.jpg
+*.mp4
+*.xml
+*.log
+bridge_log.txt
+cleanup_log.txt
+req.txt
+done.txt
+
+# App builds and tools
+*.apk
+*.aab
+adb.exe
+*.dll
+
+# Reports produced during testing
+*.docx
+*.xlsx
+
+# OS files
+Thumbs.db
+.DS_Store

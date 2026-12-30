@@ -1,0 +1,7 @@
+# Normalise line endings: Windows scripts need CRLF, shell and Python need LF.
+* text=auto
+*.vbs text eol=crlf
+*.sh  text eol=lf
+*.py  text eol=lf
+*.md  text eol=lf
+*.txt text eol=lf
